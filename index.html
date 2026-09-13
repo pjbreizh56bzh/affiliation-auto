@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Formation Express IA — BZHandiBreizh</title>
+<meta name="description" content="7 jours pour démarrer avec l'IA et l'automatisation : guides, workflows n8n, et un accompagnement pour lancer votre première automatisation." />
+<style>
+  :root {
+    --bg: #0f1416; --surface: #171e21; --line: #2a3338;
+    --text: #e9eef0; --muted: #9aa7ac; --accent: #4fd1c5; --accent-ink: #06201d;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 56px 20px 80px; text-align: center; }
+  .eyebrow { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+  h1 { font-size: 2rem; margin: 10px 0 14px; }
+  .lede { color: var(--muted); font-size: 1.05rem; max-width: 46ch; margin: 0 auto 28px; }
+  .price { font-size: 2.4rem; font-weight: 700; }
+  .price span { font-size: 1.1rem; color: var(--muted); text-decoration: line-through; margin-left: 10px; font-weight: 400; }
+  ol.program { list-style: none; padding: 0; margin: 28px 0; text-align: left; max-width: 460px; margin-inline: auto; counter-reset: day; }
+  ol.program li { padding: 10px 0 10px 40px; border-bottom: 1px solid var(--line); position: relative; }
+  ol.program li:before { counter-increment: day; content: "J" counter(day); position: absolute; left: 0; top: 10px; color: var(--accent); font-weight: 700; font-size: .85rem; }
+  a.btn {
+    display: inline-block; background: var(--accent); color: var(--accent-ink);
+    text-decoration: none; font-weight: 700; font-size: 1.05rem;
+    padding: 14px 32px; border-radius: 10px; margin-top: 20px;
+  }
+  a.btn:hover { opacity: .9; }
+  footer { margin-top: 48px; color: var(--muted); font-size: .9rem; }
+  footer a { color: var(--accent); }
+  p.email-fallback { font-size: .85rem; color: var(--muted); margin-top: 16px; display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; }
+  p.email-fallback code { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 2px 6px; }
+  p.email-fallback button {
+    background: none; border: 1px solid var(--line); color: var(--accent);
+    border-radius: 6px; padding: 3px 10px; font-size: .8rem; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="eyebrow">BZHandiBreizh</div>
+    <h1>Formation Express IA — 7 jours</h1>
+    <p class="lede">Un programme court pour comprendre l'IA générative et automatiser votre première tâche répétitive, sans prérequis technique.</p>
+    <div class="price">47€ <span>89€</span></div>
+
+    <ol class="program">
+      <li><b>Jour 1-2 — Comprendre l'IA générative</b><br>ChatGPT vs Claude, cas d'usage concrets pour votre activité.</li>
+      <li><b>Jour 3-4 — Automatiser une tâche répétitive</b><br>Découverte de n8n, premier workflow simple (email, tableur).</li>
+      <li><b>Jour 5 — Prompts qui fonctionnent</b><br>Bibliothèque de prompts prêts à l'emploi pour votre secteur.</li>
+      <li><b>Jour 6 — Construire votre propre automatisation</b><br>Application guidée sur un cas réel de votre activité.</li>
+      <li><b>Jour 7 — Aller plus loin</b><br>Ressources pour continuer seul(e), et point de suivi par e-mail.</li>
+    </ol>
+
+    <a class="btn" href="mailto:pjbreizh56bzh@gmail.com?subject=Inscription%20-%20Formation%20Express%20IA%20(47%E2%82%AC)&body=Bonjour%2C%0A%0AJe%20souhaite%20m%27inscrire%20%C3%A0%20la%20Formation%20Express%20IA%20(47%E2%82%AC)%20par%20virement%20bancaire.%20Merci%20de%20m%27envoyer%20vos%20coordonn%C3%A9es%20bancaires%20(IBAN).%0A%0ACordialement.">S'inscrire par virement →</a>
+    <p class="email-fallback">
+      Le bouton n'ouvre rien ? Écrivez à <code id="email-addr">pjbreizh56bzh@gmail.com</code>
+      <button type="button" id="copy-email">Copier</button>
+    </p>
+
+    <footer>
+      Un projet <a href="https://pjbreizh56bzh.github.io/ia-viral-site/">BZHandiBreizh</a> ·
+      <a href="https://github.com/pjbreizh56bzh/bzhandibreizh-produits-numeriques#catalogue">voir le catalogue complet</a>
+    </footer>
+  </div>
+  <script>
+    document.getElementById('copy-email').addEventListener('click', async (e) => {
+      try {
+        await navigator.clipboard.writeText('pjbreizh56bzh@gmail.com');
+        e.target.textContent = 'Copié !';
+        setTimeout(() => (e.target.textContent = 'Copier'), 2000);
+      } catch (err) {
+        e.target.textContent = 'Sélectionnez le texte ci-dessus';
+      }
+    });
+  </script>
+</body>
+</html>
